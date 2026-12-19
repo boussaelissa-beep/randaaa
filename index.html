@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gift for you</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="fx"></canvas>
+
+<!-- Welcome page -->
+<section id="welcome">
+  <p class="eyebrow">Happy Birthday</p>
+  <h1>Gift for you <span class="heart">♡</span></h1>
+  <div class="rule"><span class="dia"></span></div>
+  <button id="openBtn" class="open-btn" type="button">Open your gift</button>
+</section>
+
+<!-- Gift page: two separate halves -->
+<main id="gift" hidden>
+
+  <section class="half letter-half">
+    <article class="paper">
+      <span class="corner c1"></span><span class="corner c2"></span>
+      <span class="corner c3"></span><span class="corner c4"></span>
+      <p class="msg">Happy birthday hayati kol 3am onta bkhyr nhbk bzaf w vrmnt ntmnalk hayat bzaf hayla w tnj7 fi hyatk w t3ich a7la ayamk drtlk had site cadoaux lik haha randa m3ndhach drahem😭 lsl tfkrtk w dima f qlbi    <span class="sig">N7bk💚</span></p>
+    </article>
+  </section>
+
+  <section class="half photo-half">
+    <figure class="polaroid">
+      <span class="tape"></span>
+      <span class="gem g1">✦</span>
+      <span class="gem g2">◆</span>
+      <span class="gem g3">✦</span>
+      <span class="gem g4">◆</span>
+      <img id="giftPhoto" src="ranooo.jfif" alt="Birthday gift photo" loading="eager">
+      <figcaption><span class="dia"></span></figcaption>
+    </figure>
+  </section>
+
+</main>
+
+<!-- Music control -->
+<div class="player" id="player" hidden>
+  <span class="note" aria-hidden="true">♪</span>
+  <button id="playBtn" type="button" aria-label="Play music">▶</button>
+  <button id="pauseBtn" type="button" aria-label="Pause music">❚❚</button>
+  <span id="musicMsg" aria-live="polite"></span>
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
